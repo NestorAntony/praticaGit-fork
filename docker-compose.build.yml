@@ -1,7 +1,7 @@
 services:
   build-app:
     image: eclipse-temurin:17-jdk
-    working_dir: /app
-    volumes:
-      - ${WORKSPACE:-.}:/app
+    working_dir: ${WORKSPACE:-/app}
+    volumes_from:
+      - jenkins-ci
     command: sh -c "mkdir -p out && javac -d out src/*.java"
