@@ -6,7 +6,7 @@ public class Main {
         int[] dadosOriginais = {64, 34, 25, 12, 22, 11, 90};
 
         // Testando o Bubble Sort
-        int[] vetorBubble = Arrays.copyOf(dadosOriginais, dadosOriginais.length);
+        int[] vetorBubble = Arrays.copyOf(dadosOriginais, dadosOriginais.length)//;
         bubbleSort(vetorBubble);
         System.out.println("Ordenado com Bubble Sort: " + Arrays.toString(vetorBubble));
 
