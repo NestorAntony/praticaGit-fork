@@ -3,5 +3,5 @@ services:
     image: eclipse-temurin:17-jdk
     working_dir: /app
     volumes:
-      - ../..:/app
+      - ${WORKSPACE}:/app
     command: sh -c "mkdir -p out && javac -d out src/*.java"
