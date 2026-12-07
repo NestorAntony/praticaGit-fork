@@ -1,0 +1,7 @@
+services:
+  test-app:
+    image: eclipse-temurin:17-jdk
+    working_dir: /app
+    volumes:
+      - ../..:/app
+    command: java -ea -cp out MainTestSemJUnit
