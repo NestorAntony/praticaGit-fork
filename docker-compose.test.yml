@@ -2,6 +2,10 @@ services:
   test-app:
     image: eclipse-temurin:17-jdk
     working_dir: ${WORKSPACE:-/app}
-    volumes_from:
-      - jenkins-ci
+    volumes:
+      - jenkins_home:/var/jenkins_home
     command: java -ea -cp out MainTestSemJUnit
+
+volumes:
+  jenkins_home:
+    external: true
